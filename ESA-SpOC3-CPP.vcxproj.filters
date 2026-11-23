@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup><Filter Include="Source Files"><UniqueIdentifier>{8B4EC3C1-66FB-4565-99ED-889BBB349197}</UniqueIdentifier></Filter><Filter Include="Data"><UniqueIdentifier>{C012CB0D-6B44-4350-B2E1-5668E02763C5}</UniqueIdentifier></Filter><Filter Include="Docs"><UniqueIdentifier>{2E835F0D-D5F6-4915-98DC-A6F283158342}</UniqueIdentifier></Filter></ItemGroup>
+  <ItemGroup><ClCompile Include="src\main.cpp"><Filter>Source Files</Filter></ClCompile></ItemGroup>
+  <ItemGroup><None Include="README.md"><Filter>Docs</Filter></None><None Include="docs\ESA-Challenge-README.md"><Filter>Docs</Filter></None><None Include="data\easy.gr"><Filter>Data</Filter></None><None Include="data\medium.gr"><Filter>Data</Filter></None><None Include="data\hard.gr"><Filter>Data</Filter></None></ItemGroup>
+</Project>
