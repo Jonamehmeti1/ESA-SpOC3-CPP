@@ -1,0 +1,65 @@
+easy   | candidate  1 | torso size 1357 | independent width  21 | CSV  21
+easy   | candidate  2 | torso size   61 | independent width  20 | CSV  20
+easy   | candidate  3 | torso size   60 | independent width  19 | CSV  19
+easy   | candidate  4 | torso size   59 | independent width  18 | CSV  18
+easy   | candidate  5 | torso size   28 | independent width  17 | CSV  17
+easy   | candidate  6 | torso size   27 | independent width  16 | CSV  16
+easy   | candidate  7 | torso size   26 | independent width  15 | CSV  15
+easy   | candidate  8 | torso size   24 | independent width  14 | CSV  14
+easy   | candidate  9 | torso size   22 | independent width  13 | CSV  13
+easy   | candidate 10 | torso size   20 | independent width  12 | CSV  12
+easy   | candidate 11 | torso size   16 | independent width  10 | CSV  10
+easy   | candidate 12 | torso size   15 | independent width   9 | CSV   9
+easy   | candidate 13 | torso size   14 | independent width   8 | CSV   8
+easy   | candidate 14 | torso size   13 | independent width   7 | CSV   7
+easy   | candidate 15 | torso size   12 | independent width   6 | CSV   6
+easy   | candidate 16 | torso size   10 | independent width   5 | CSV   5
+easy   | candidate 17 | torso size    6 | independent width   4 | CSV   4
+easy   | candidate 18 | torso size    4 | independent width   3 | CSV   3
+easy   | candidate 19 | torso size    3 | independent width   2 | CSV   2
+easy   | candidate 20 | torso size    1 | independent width   0 | CSV   0
+easy: 20 valid candidate vectors, 3 unique permutations; CSV disagreements=0
+medium | candidate  1 | torso size 1399 | independent width 280 | CSV 280
+medium | candidate  2 | torso size  521 | independent width 266 | CSV 266
+medium | candidate  3 | torso size  506 | independent width 251 | CSV 251
+medium | candidate  4 | torso size  491 | independent width 236 | CSV 236
+medium | candidate  5 | torso size  476 | independent width 222 | CSV 222
+medium | candidate  6 | torso size  460 | independent width 207 | CSV 207
+medium | candidate  7 | torso size  445 | independent width 192 | CSV 192
+medium | candidate  8 | torso size  430 | independent width 177 | CSV 177
+medium | candidate  9 | torso size  170 | independent width 163 | CSV 163
+medium | candidate 10 | torso size  149 | independent width 148 | CSV 148
+medium | candidate 11 | torso size  134 | independent width 133 | CSV 133
+medium | candidate 12 | torso size  119 | independent width 118 | CSV 118
+medium | candidate 13 | torso size  105 | independent width 104 | CSV 104
+medium | candidate 14 | torso size   90 | independent width  89 | CSV  89
+medium | candidate 15 | torso size   75 | independent width  74 | CSV  74
+medium | candidate 16 | torso size   60 | independent width  59 | CSV  59
+medium | candidate 17 | torso size   46 | independent width  45 | CSV  45
+medium | candidate 18 | torso size   31 | independent width  30 | CSV  30
+medium | candidate 19 | torso size   16 | independent width  15 | CSV  15
+medium | candidate 20 | torso size    1 | independent width   0 | CSV   0
+medium: 20 valid candidate vectors, 3 unique permutations; CSV disagreements=0
+hard   | candidate  1 | torso size 2426 | independent width 499 | CSV 499
+hard   | candidate  2 | torso size  476 | independent width 473 | CSV 473
+hard   | candidate  3 | torso size  450 | independent width 447 | CSV 447
+hard   | candidate  4 | torso size  424 | independent width 421 | CSV 421
+hard   | candidate  5 | torso size  396 | independent width 394 | CSV 394
+hard   | candidate  6 | torso size  370 | independent width 368 | CSV 368
+hard   | candidate  7 | torso size  344 | independent width 342 | CSV 342
+hard   | candidate  8 | torso size  318 | independent width 316 | CSV 316
+hard   | candidate  9 | torso size  291 | independent width 289 | CSV 289
+hard   | candidate 10 | torso size  265 | independent width 263 | CSV 263
+hard   | candidate 11 | torso size  239 | independent width 237 | CSV 237
+hard   | candidate 12 | torso size  213 | independent width 211 | CSV 211
+hard   | candidate 13 | torso size  186 | independent width 184 | CSV 184
+hard   | candidate 14 | torso size  159 | independent width 158 | CSV 158
+hard   | candidate 15 | torso size  133 | independent width 132 | CSV 132
+hard   | candidate 16 | torso size  107 | independent width 106 | CSV 106
+hard   | candidate 17 | torso size   80 | independent width  79 | CSV  79
+hard   | candidate 18 | torso size   54 | independent width  53 | CSV  53
+hard   | candidate 19 | torso size   28 | independent width  27 | CSV  27
+hard   | candidate 20 | torso size    1 | independent width   0 | CSV   0
+hard: 20 valid candidate vectors, 2 unique permutations; CSV disagreements=0
+
+Independent published-rule check: PASSED
