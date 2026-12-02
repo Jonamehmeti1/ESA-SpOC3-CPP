@@ -19,13 +19,11 @@ struct Graph {
     vector<unordered_set<int>> adj;
     size_t edges = 0;
 };
-
 Graph readGraph(const string& path) {
     ifstream input(path);
     if (!input) {
         throw runtime_error("Cannot open graph: " + path);
     }
-
     vector<pair<int, int>> edges;
     int from, to;
     int maxVertex = -1;

@@ -8,8 +8,7 @@ It contains the official ESA graph inputs and a greedy minimum-degree optimizati
 1. Extract the ZIP and open `ESA-SpOC3-CPP.sln`.
 2. Choose **Release** and **x64** in the toolbar.
 3. Build with **Ctrl+Shift+B**, then run with **Ctrl+F5**.
-4. Default test is `data/easy.gr`. Output is written to `results/easy_improved_submission.json`; `results/comparison.csv` contains baseline and improved Pareto points.
-
+4. The default test uses data/easy.gr. The generated solutions are saved to results/easy_improved_submission.json, while algorithm comparisons are saved to results/small-graph_comparison.csv. Each dataset has its own comparison file to prevent results from being overwritten.
 No editing of Command Arguments or moving of input files is necessary.
 
 ## What's implemented
@@ -34,6 +33,14 @@ To change test data in Visual Studio use Project Properties → Configuration Pr
 ## Notes
 
 The official graph specification is bundled in `docs/ESA-Challenge-README.md`.
-The C++ evaluation follows the published eliminate-and-fill rule, but has **not** been checked against ESA's server-side evaluator. Do not confuse a valid JSON file with a scored ESA solution. Benchmark and validate before submission.
+The C++ evaluation follows the published eliminate-and-fill rule, but has **not** been checked against ESA's server-side evaluator. Do not confuse a valid JSON file with a scored ESA solution.The generated solutions have been checked using an independent validation script based on the published ESA problem rules. The results of the validation and performance analysis are documented in the docs/ folder. However, the solutions have not been verified using ESA's official server-side evaluator.
 
 The CSV contains the *complete* Pareto fronts of evaluated orders; the JSON contains at most 20 sampled candidates. The heuristic is not globally optimal. Larger graphs may take substantially longer.
+
+## Project Documentation
+
+The project includes the following documentation:
+- docs/performance_analysis.md — Comparison of algorithm results across the three datasets.
+- docs/complexity_analysis.md — Time and space complexity analysis.
+- docs/validation_report.md — Independent validation results and limitations.
+- scripts/validate_esa_results.py — Script used to verify the generated solutions.
